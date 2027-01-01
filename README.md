@@ -150,7 +150,9 @@ The browser talks to the database directly, so the rules live in the database, n
 - **Tested as an attacker would try it**: automated tests act as a visitor, a signed-in stranger
   and the admin, and check what each one *can't* do.
 
-The full write-up is on the site: [Portfolio case study](https://lhester-portfolio.pages.dev/projects/portfolio-access-control).
+The full write-up is on the site.
+
+<a href="https://lhester-portfolio.pages.dev/projects/portfolio-access-control"><picture><source media="(prefers-color-scheme: light)" srcset="doc/buttons/case-study-light.webp"><img src="doc/buttons/case-study-dark.webp" alt="Read the case study" width="202"></picture></a>
 
 ---
 
@@ -172,7 +174,9 @@ The full write-up is on the site: [Portfolio case study](https://lhester-portfol
 This is the **public showcase** of my portfolio: an overview with screenshots.
 The source code is kept in a private repository and is not included here.
 
-All rights reserved; see [LICENSE](LICENSE).
+All rights reserved.
+
+<a href="LICENSE"><picture><source media="(prefers-color-scheme: light)" srcset="doc/buttons/license-light.webp"><img src="doc/buttons/license-dark.webp" alt="View license" width="150"></picture></a>
 
 ---
 
@@ -180,4 +184,6 @@ All rights reserved; see [LICENSE](LICENSE).
 
 **Al Fhyl Lhester C. Tomenio**, BS Information Technology, Northwest Samar State University
 
-[Portfolio](https://lhester-portfolio.pages.dev/) · [GitHub](https://github.com/fumio65) · [CampusFind showcase](https://github.com/fumio65/campusfind-showcase)
+<a href="https://lhester-portfolio.pages.dev/"><picture><source media="(prefers-color-scheme: light)" srcset="doc/buttons/portfolio-light.webp"><img src="doc/buttons/portfolio-dark.webp" alt="Portfolio" width="122"></picture></a>
+<a href="https://github.com/fumio65"><picture><source media="(prefers-color-scheme: light)" srcset="doc/buttons/github-light.webp"><img src="doc/buttons/github-dark.webp" alt="GitHub" width="112"></picture></a>
+<a href="https://github.com/fumio65/campusfind-showcase"><picture><source media="(prefers-color-scheme: light)" srcset="doc/buttons/campusfind-light.webp"><img src="doc/buttons/campusfind-dark.webp" alt="CampusFind showcase" width="222"></picture></a>
