@@ -15,7 +15,8 @@ Network & IT infrastructure, shown as a network.
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![Cloudflare Pages](https://img.shields.io/badge/Cloudflare%20Pages-F38020?logo=cloudflare&logoColor=white)
 
-[**Visit the live site**](https://lhester-portfolio.pages.dev/)
+<a href="https://lhester-portfolio.pages.dev/"><picture><source media="(prefers-color-scheme: light)" srcset="https://lhester-portfolio.pages.dev/api/readme/light/button/portfolio.svg"><img src="https://lhester-portfolio.pages.dev/api/readme/dark/button/portfolio.svg" alt="View portfolio"></picture></a>
+<a href="https://lhester-portfolio.pages.dev/cv"><picture><source media="(prefers-color-scheme: light)" srcset="https://lhester-portfolio.pages.dev/api/readme/light/button/cv.svg"><img src="https://lhester-portfolio.pages.dev/api/readme/dark/button/cv.svg" alt="View CV"></picture></a>
 
 <img src="doc/screenshots/banner.webp" alt="The portfolio on phones, in light and dark mode, and on a computer" width="100%" />
 
