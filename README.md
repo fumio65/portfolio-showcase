@@ -8,12 +8,12 @@
 
 Network & IT infrastructure, shown as a network.
 
-![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Cloudflare Pages](https://img.shields.io/badge/Cloudflare%20Pages-F38020?logo=cloudflare&logoColor=white)
+<picture><source media="(prefers-color-scheme: light)" srcset="doc/badges/react-light.webp"><img src="doc/badges/react-dark.webp" alt="React 19" width="99"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="doc/badges/typescript-light.webp"><img src="doc/badges/typescript-dark.webp" alt="TypeScript" width="110"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="doc/badges/vite-light.webp"><img src="doc/badges/vite-dark.webp" alt="Vite" width="70"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="doc/badges/tailwind-light.webp"><img src="doc/badges/tailwind-dark.webp" alt="Tailwind CSS" width="123"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="doc/badges/postgresql-light.webp"><img src="doc/badges/postgresql-dark.webp" alt="PostgreSQL" width="115"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="doc/badges/cloudflare-light.webp"><img src="doc/badges/cloudflare-dark.webp" alt="Cloudflare Pages" width="147"></picture>
 
 <a href="https://lhester-portfolio.pages.dev/"><picture><source media="(prefers-color-scheme: light)" srcset="https://lhester-portfolio.pages.dev/api/readme/light/button/portfolio.svg"><img src="https://lhester-portfolio.pages.dev/api/readme/dark/button/portfolio.svg" alt="View portfolio"></picture></a>
 <a href="https://lhester-portfolio.pages.dev/cv"><picture><source media="(prefers-color-scheme: light)" srcset="https://lhester-portfolio.pages.dev/api/readme/light/button/cv.svg"><img src="https://lhester-portfolio.pages.dev/api/readme/dark/button/cv.svg" alt="View CV"></picture></a>
